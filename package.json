@@ -38,12 +38,10 @@
     "uglify-js": "~2.4.8"
   },
   "browser": {
-    "./lib/unzip.js": "./browser/unzip.js",
-    "./lib/docx/files.js": "./browser/docx/files.js"
+    "./lib/docx/files.js": "./browser/docx/files.js",
+    "./lib/unzip.js": "./browser/unzip.js"
   },
-  "bin": {
-    "mammoth": "bin/mammoth"
-  },
+  "bin": "bin/mammoth",
   "scripts": {
     "pretest": "eslint lib test",
     "test": "mocha 'test/**/*.tests.js'",
