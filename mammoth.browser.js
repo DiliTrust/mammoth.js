@@ -608,6 +608,7 @@ function Document(children, options) {
 function Paragraph(children, properties) {
     properties = properties || {};
     var indent = properties.indent || {};
+    var spacing = properties.spacing || {};
     return {
         type: types.paragraph,
         children: children,
@@ -620,6 +621,12 @@ function Paragraph(children, properties) {
             end: indent.end || null,
             firstLine: indent.firstLine || null,
             hanging: indent.hanging || null
+        },
+        spacing: {
+            lineRule: spacing.lineRule || null,
+            line: spacing.line || null,
+            before: spacing.before || null,
+            after: spacing.after || null
         }
     };
 }
@@ -858,6 +865,15 @@ function BodyReader(options) {
         };
     }
 
+    function readParagraphSpacing(element) {
+        return {
+            lineRule: element.attributes["w:lineRule"],
+            line: element.attributes["w:line"],
+            before: element.attributes["w:before"],
+            after: element.attributes["w:after"]
+        };
+    }
+
     function readRunProperties(element) {
         return readRunStyle(element).map(function(style) {
             var fontSizeString = element.firstOrEmpty("w:sz").attributes["w:val"];
@@ -1032,7 +1048,8 @@ function BodyReader(options) {
                     styleName: style.name,
                     alignment: element.firstOrEmpty("w:jc").attributes["w:val"],
                     numbering: readNumberingProperties(style.styleId, element.firstOrEmpty("w:numPr"), numbering),
-                    indent: readParagraphIndent(element.firstOrEmpty("w:ind"))
+                    indent: readParagraphIndent(element.firstOrEmpty("w:ind")),
+                    spacing: readParagraphSpacing(element.firstOrEmpty("w:spacing"))
                 };
             });
         },
