@@ -647,7 +647,8 @@ function Run(children, properties) {
         verticalAlignment: properties.verticalAlignment || verticalAlignment.baseline,
         font: properties.font || null,
         fontSize: properties.fontSize || null,
-        color: properties.color || null
+        color: properties.color || null,
+        highlight: properties.highlight || null
     };
 }
 
@@ -894,7 +895,8 @@ function BodyReader(options) {
                 isStrikethrough: readBooleanElement(element.first("w:strike")),
                 isAllCaps: readBooleanElement(element.first("w:caps")),
                 isSmallCaps: readBooleanElement(element.first("w:smallCaps")),
-                color: element.firstOrEmpty("w:color").attributes["w:val"]
+                color: element.firstOrEmpty("w:color").attributes["w:val"],
+                highlight: element.firstOrEmpty("w:highlight").attributes["w:val"]
             };
         });
     }

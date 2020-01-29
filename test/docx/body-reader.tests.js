@@ -682,6 +682,14 @@ test("run has color read from properties", function() {
     assert.deepEqual(run.color, "FFFFFF");
 });
 
+test("run has highlight read from properties", function() {
+    var colorXml = new XmlElement("w:highlight", {"w:val": "FFFFFF"});
+    var runXml = runWithProperties([colorXml]);
+
+    var run = readXmlElementValue(runXml);
+    assert.deepEqual(run.highlight, "FFFFFF");
+});
+
 test("run has null fontSize by default", function() {
     var runXml = runWithProperties([]);
 
