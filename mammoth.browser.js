@@ -654,6 +654,7 @@ function Run(children, properties) {
         verticalAlignment: properties.verticalAlignment || verticalAlignment.baseline,
         font: properties.font || null,
         fontSize: properties.fontSize || null,
+        size: properties.size || null,
         color: properties.color || null,
         highlight: properties.highlight || null
     };
@@ -914,6 +915,7 @@ function BodyReader(options) {
                 verticalAlignment: element.firstOrEmpty("w:vertAlign").attributes["w:val"],
                 font: element.firstOrEmpty("w:rFonts").attributes["w:ascii"],
                 fontSize: fontSize,
+                size: element.firstOrEmpty("w:sz").attributes["w:val"],
                 isBold: readBooleanElement(element.first("w:b")),
                 isUnderline: readUnderline(element.first("w:u")),
                 isItalic: readBooleanElement(element.first("w:i")),
