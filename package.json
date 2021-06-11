@@ -31,11 +31,11 @@
     "browserify": "~13.0.1",
     "browserify-prepend-licenses": "~1.0.0",
     "duck": "^0.1.12",
-    "eslint": "2.13.1",
-    "hamjest": "2.13.0",
-    "mocha": "~2.2.5",
+    "eslint": "^7.28.0",
+    "hamjest": "^3.7.2",
+    "mocha": "~7.2.0",
     "temp": "^0.9.4",
-    "uglify-js": "~2.4.8"
+    "uglify-js": "~2.8.29"
   },
   "browser": {
     "./lib/docx/files.js": "./browser/docx/files.js",
@@ -47,5 +47,10 @@
     "test": "mocha 'test/**/*.tests.js'",
     "prepublish": "make mammoth.browser.min.js"
   },
-  "license": "BSD-2-Clause"
+  "license": "BSD-2-Clause",
+  "resolutions": {
+    "underscore": "~1.13.1",
+    "elliptic": "~6.5.4",
+    "minimist": "~1.2.5"
+  }
 }
