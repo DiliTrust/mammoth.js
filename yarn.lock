@@ -68,6 +68,32 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@hyperlex/mammoth@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "@hyperlex/mammoth@workspace:."
+  dependencies:
+    argparse: ~1.0.3
+    bluebird: ~3.4.0
+    browserify: ~13.0.1
+    browserify-prepend-licenses: ~1.0.0
+    dingbat-to-unicode: ^1.0.1
+    duck: ^0.1.12
+    eslint: ^7.28.0
+    hamjest: ^3.7.2
+    jszip: ^3.7.1
+    lop: ^0.4.1
+    mocha: ~7.2.0
+    path-is-absolute: ^1.0.0
+    sax: ~1.1.1
+    temp: ^0.9.4
+    uglify-js: ~2.8.29
+    underscore: ^1.13.1
+    xmlbuilder: ^10.0.0
+  bin:
+    mammoth: bin/mammoth
+  languageName: unknown
+  linkType: soft
+
 "@isaacs/cliui@npm:^9.0.0":
   version: 9.0.0
   resolution: "@isaacs/cliui@npm:9.0.0"
@@ -2807,32 +2833,6 @@ __metadata:
   checksum: 4fb9dbb739b33565c85dacdcff7eb9388d8f36f326a59dc13375f01af809c42c48aa5d1f4840ee36623b2461a15476e1e79e4548ca1af30b42e1e324705ac8b3
   languageName: node
   linkType: hard
-
-"mammoth@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "mammoth@workspace:."
-  dependencies:
-    argparse: ~1.0.3
-    bluebird: ~3.4.0
-    browserify: ~13.0.1
-    browserify-prepend-licenses: ~1.0.0
-    dingbat-to-unicode: ^1.0.1
-    duck: ^0.1.12
-    eslint: ^7.28.0
-    hamjest: ^3.7.2
-    jszip: ^3.7.1
-    lop: ^0.4.1
-    mocha: ~7.2.0
-    path-is-absolute: ^1.0.0
-    sax: ~1.1.1
-    temp: ^0.9.4
-    uglify-js: ~2.8.29
-    underscore: ^1.13.1
-    xmlbuilder: ^10.0.0
-  bin:
-    mammoth: bin/mammoth
-  languageName: unknown
-  linkType: soft
 
 "markdown@npm:~0.4.0":
   version: 0.4.0
